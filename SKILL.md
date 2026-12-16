@@ -1,6 +1,6 @@
 ---
 name: wissenschaftscheck
-description: Prüfe wissenschaftliche und populärwissenschaftliche Publikationen sowie mutmaßlich pseudowissenschaftliche Aussagen aller Fachgebiete. Erkläre das Ergebnis ohne vorausgesetztes Fachwissen. Nutze den Skill für kritische Reviews, Quellenchecks und die Einordnung von Studien, Büchern, Medienbeiträgen, Vorträgen und Werbeversprechen einschließlich KI, LLM und GEO.
+description: Prüfe wissenschaftliche und populärwissenschaftliche Publikationen sowie mutmaßlich pseudowissenschaftliche Aussagen aller Fachgebiete. Erkläre das Ergebnis ohne vorausgesetztes Fachwissen. Nutze den Skill für kritische Reviews, Quellenchecks und die Einordnung von Studien, Büchern, Medienbeiträgen, Vorträgen und Werbeversprechen.
 ---
 
 # Wissenschaftscheck
